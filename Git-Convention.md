@@ -12,7 +12,7 @@ prefix: 작업 내용
 - docs : 문서 수정에 대한 커밋
 - style : 코드 스타일 혹은 포맷 등에 관한 커밋
 - refactor : 코드 리팩토링에 대한 커밋
-- test : 테스트 코드 수정에 대한 커밋
+- test : 테스트 코드 생성 및 수정에 대한 커밋
 
 ## Git branch convention
 - [main] : 메인 브랜치
